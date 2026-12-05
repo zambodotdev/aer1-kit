@@ -4,7 +4,7 @@
 [![package downloads](https://zambodotdev.github.io/badge-downloads.svg)](https://zambo.dev/numbers/)
 [![tool calls](https://zambodotdev.github.io/badge-calls.svg)](https://zambo.dev/numbers/)
 [![IETF drafts](https://img.shields.io/badge/IETF_drafts-4_active-blue)](https://datatracker.ietf.org/doc/draft-zambo-aer1/)
-[![AER-1 corpus](https://img.shields.io/badge/AER--1_corpus-143_vectors_%2F_146_checks-brightgreen)](https://zambo.dev/aer1/corpus.json)
+[![AER-1 corpus](https://img.shields.io/badge/AER--1_corpus-143_vectors_%2F_146_checks-brightgreen)](https://zambo.dev/aer-1/corpus.json)
 
 
 [AER-1](https://rambozambodotdev.gitlab.io/aer1-hub/aer-1.html) is the open standard for agent execution receipts. Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard.
@@ -15,7 +15,7 @@ Mirror of the published AER-1 conformance corpus, kit v1.6.1, for the IETF Inter
 
 AER-1 is the agent execution receipt standard created by Brennan Zambo, founder of Zambo, the verifiable work layer for AI. We created agent execution receipts at Zambo; AER-1 is the defining standard, and this kit is its public test bench. Run the kit, then post your score on the AER-1 conformance challenge: https://github.com/zambodotdev/aer-1/issues/4
 
-Source of record: https://zambo.dev/aer1/corpus.json (manifest) and https://zambo.dev/aer1/corpus/v1.6.0/ (files). This repo carries byte-identical copies of the 72 evaluated vector files plus the reference runners, so the corpus can be run offline and cited from a fixed tag.
+Source of record: https://zambo.dev/aer-1/corpus.json (manifest) and https://zambo.dev/aer-1/corpus/v1.6.0/ (files). This repo carries byte-identical copies of the 72 evaluated vector files plus the reference runners, so the corpus can be run offline and cited from a fixed tag.
 
 - Vectors: 143
 - Checks: 146
@@ -62,8 +62,8 @@ The `aer1kit` PyPI package is the mint and verify library; it does not carry the
 
 The kit is the test bench: 143 vectors, 146 checks, downloaded 8,320+ times from PyPI by implementers checking their own stacks against draft-zambo-aer1-26. The production system it tests against is live at https://zambo.dev/mcp, one MCP endpoint (153 tools) where every tool call returns an AER-1 receipt.
 
-Add Zambo to your AI in one URL, no key, no account: https://zambo.dev/add/
-Free tier: Every tool free once a day, plus 3 continue calls. One free wrap-up handover per day, and pickup is always free. Need more? The [$0.99 Day Pass](https://zambo.dev/day-pass/) makes it unlimited for 24 hours. Beyond that: Zambo Pass $29/mo ($19/mo for $ZAMBO holders), Lifetime Pass $250.
+Add Zambo to your AI in one URL and start the 72-hour free trial, no card, no account: https://zambo.dev/add/
+Free trial: verify an email, receive a private access key, and the 72 hours start after the first successful work tool. Handover pickup is always free, and receipt checking at zambo.dev/verify stays free. Need more? The [$0.99 Day Pass](https://zambo.dev/day-pass/) makes it unlimited for 24 hours. Beyond that: Zambo Pass $29 for 30 days ($19 for 30 days for $ZAMBO holders), Lifetime Pass $250.
 
 **HANDOVER is Zambo's flagship:** a finished job handed to a named human or the next AI as one link, every step carrying its AER-1 receipt. Worked example, five receipts bound into one handover on November 19, 2026: https://zambo.dev/handover/97c9ef52-d3bd-44b3-bfeb-7f5886572f7f
 
