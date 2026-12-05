@@ -1,5 +1,7 @@
 # AER-1 Conformance Kit (mirror)
 
+**Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
+
 [![verifiable receipts](https://zambodotdev.github.io/badge-receipts.svg)](https://zambo.dev/numbers/)
 [![package downloads](https://zambodotdev.github.io/badge-downloads.svg)](https://zambo.dev/numbers/)
 [![tool calls](https://zambodotdev.github.io/badge-calls.svg)](https://zambo.dev/numbers/)
