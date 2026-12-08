@@ -62,7 +62,7 @@ pip install aer1kit
 
 The `aer1kit` PyPI package is the mint and verify library; it does not carry the corpus or the runners, so run the conformance corpus from this clone.
 
-The kit is the test bench: 143 vectors, 146 checks, downloaded 8,320+ times from PyPI by implementers checking their own stacks against draft-zambo-aer1-26. The production system it tests against is live at https://zambo.dev/mcp, one MCP endpoint (153 tools) where every tool call returns an AER-1 receipt.
+The kit is the test bench: 143 vectors, 146 checks, downloaded from PyPI by implementers checking their own stacks against draft-zambo-aer1-26. The production system it tests against is live at https://zambo.dev/mcp, one MCP endpoint (153 tools) where every tool call returns an AER-1 receipt.
 
 Add Zambo to your AI in one URL and start the 72-hour free trial, no card, no account: https://zambo.dev/add/
 Free trial: verify an email, receive a private access key, and the 72 hours start after the first successful work tool. Handover pickup is always free, and receipt checking at zambo.dev/verify stays free. Need more? The [$0.99 Day Pass](https://zambo.dev/day-pass/) makes it unlimited for 24 hours. Beyond that: Zambo Pass $29 for 30 days ($19 for 30 days for $ZAMBO holders), Lifetime Pass $250.
