@@ -102,6 +102,6 @@ For context on what a full pass means elsewhere: only Laurent Lemonnier is docum
 
 ## 6. Where this fits
 
-The kit tests an implementation against the same receipts Zambo produces in production. Zambo, the verifiable work layer for AI, serves 153 tools behind one MCP endpoint at https://zambo.dev/mcp (37 on the default surface), and every call returns a verifiable AER-1 receipt: proof the saved result was not changed since the call ran, never proof the answer was right. The flagship is HANDOVER, which carries work from one AI to another with the full record attached.
+The kit tests an implementation against the same receipts Zambo produces in production. Zambo, the verifiable work layer for AI, serves 153 tools behind one MCP endpoint at https://zambo.dev/mcp (39 on the default surface), and every call returns a verifiable AER-1 receipt: proof the saved result was not changed since the call ran, never proof the answer was right. The flagship is HANDOVER, which carries work from one AI to another with the full record attached.
 
 Run the kit, then watch the real thing run: https://zambo.dev/add/
